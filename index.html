@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelajah Islam Nusantara - Beranda</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-scene="beranda">
+    <!-- Scene 1: Halaman Pembuka Multimedia -->
+    <main id="scene-beranda" class="scene-beranda">
+        <div class="scene01-stage">
+            <!-- Background Image dari folder assets -->
+            <img src="assets/scene01-background.png" alt="Latar Peta Jelajah Islam Nusantara" class="scene01-bg">
+
+            <!-- Judul Utama -->
+            <header class="scene01-header">
+                <h1 class="scene01-title">JELAJAH ISLAM NUSANTARA</h1>
+            </header>
+
+            <!-- Tombol Utama: MULAI JELAJAH (Di atas garis pembatas bawah) -->
+            <div class="scene01-main-action">
+                <button type="button" id="btn-mulai" class="btn-mulai">
+                    MULAI JELAJAH
+                </button>
+            </div>
+
+            <!-- Baris Tombol Bawah: PETUNJUK, TUJUAN PEMBELAJARAN, TENTANG -->
+            <nav class="scene01-sub-actions" aria-label="Menu Informasi">
+                <button type="button" id="btn-petunjuk" class="btn-sub">
+                    PETUNJUK
+                </button>
+                <button type="button" id="btn-tujuan" class="btn-sub btn-sub-wide">
+                    TUJUAN PEMBELAJARAN
+                </button>
+                <button type="button" id="btn-tentang" class="btn-sub">
+                    TENTANG
+                </button>
+            </nav>
+        </div>
+    </main>
+
+    <!-- Modal Petunjuk -->
+    <div id="modal-petunjuk" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-petunjuk">
+        <div class="modal-box">
+            <button type="button" class="modal-close" data-close="modal-petunjuk" aria-label="Tutup">&times;</button>
+            <h2 id="title-petunjuk" class="modal-title">Petunjuk Penggunaan</h2>
+            <div class="modal-body">
+                <p>Selamat datang di multimedia pembelajaran interaktif <strong>Jelajah Islam Nusantara</strong>. Ikuti langkah-langkah berikut untuk menggunakan media ini:</p>
+                <ol>
+                    <li>Klik tombol <strong>MULAI JELAJAH</strong> pada halaman utama untuk masuk ke Peta Interaktif Persebaran Kerajaan Islam di Nusantara.</li>
+                    <li>Klik tombol <strong>TUJUAN PEMBELAJARAN</strong> untuk mengetahui capaian yang diharapkan setelah mempelajari materi.</li>
+                    <li>Klik tombol <strong>TENTANG</strong> untuk melihat informasi mengenai tim pengembang media pembelajaran.</li>
+                    <li>Pada halaman peta, klik salah satu <strong>titik lokasi kerajaan</strong> untuk membaca informasi dan mempelajari materi sejarah secara lengkap.</li>
+                    <li>Pada halaman materi, gunakan <strong>menu daftar kerajaan</strong> di sisi kiri (yang dapat dibuka-tutup) serta tombol tab <strong>Geografis</strong>, <strong>Politik</strong>, <strong>Ekonomi &amp; Sosbud</strong>, dan <strong>Aktivitas</strong> di bagian bawah.</li>
+                    <li>Gunakan tombol <strong>🔊 ON/OFF</strong> di pojok kanan atas untuk menyalakan atau mematikan musik latar, serta tombol <strong>HOME</strong> untuk kembali ke halaman sebelumnya.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Tujuan Pembelajaran -->
+    <div id="modal-tujuan" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-tujuan">
+        <div class="modal-box">
+            <button type="button" class="modal-close" data-close="modal-tujuan" aria-label="Tutup">&times;</button>
+            <h2 id="title-tujuan" class="modal-title">Tujuan Pembelajaran</h2>
+            <div class="modal-body">
+                <p>Setelah mengikuti pembelajaran dengan multimedia pembelajaran interaktif, siswa diharapkan mampu:</p>
+                <ol>
+                    <li>Mengidentifikasi dan menjelaskan Kerajaan-Kerajaan Islam di Indonesia,</li>
+                    <li>Menghubungkan informasi mengenai kerajaan, tokoh, dan perkembangannya,</li>
+                    <li>Melaksanakan rangkaian aktivitas dan kuis interaktif yang tersedia dengan tepat sesuai instruksi.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Tentang -->
+    <div id="modal-tentang" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-tentang">
+        <div class="modal-box modal-box-wide">
+            <button type="button" class="modal-close" data-close="modal-tentang" aria-label="Tutup">&times;</button>
+            <h2 id="title-tentang" class="modal-title">Tentang Pengembang</h2>
+            <div class="modal-body">
+                <p>Media pembelajaran <strong>Jelajah Islam Nusantara</strong> dikembangkan oleh mahasiswa Program Studi Teknologi Pendidikan, Universitas Negeri Jakarta, sebagai salah satu bentuk pemanfaatan teknologi dalam mendukung proses pembelajaran sejarah Islam di Indonesia.</p>
+                <p>Media ini disusun dan dikembangkan secara kolaboratif oleh:</p>
+                <ol>
+                    <li>Aisyah Shabiroh (1101624037)</li>
+                    <li>Gina Nur Safa (1101624013)</li>
+                    <li>Rahmi Fuadah (1101624048)</li>
+                </ol>
+                <p>Melalui media ini, pengembang berharap siswa dapat mengenal sejarah kerajaan-kerajaan Islam di Indonesia dengan lebih mudah, menarik, dan interaktif, sekaligus menumbuhkan ketertarikan untuk mempelajari sejarah dan warisan Islam di Nusantara.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/navigation.js"></script>
+</body>
+</html>
